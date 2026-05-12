@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你最适合英雄联盟的哪个英雄？</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    
+    <!-- ========== 开始页 ========== -->
+    <div id="start-page" class="page active">
+      <h1>发现你灵魂深处的英雄</h1>
+      <p class="intro-text">
+        符文之地的风已经吹起。<br>
+        接下来的20道情境题将深入你的性格坐标，<br>
+        找到那位与你的灵魂共鸣的英雄。
+      </p>
+      <button id="start-btn">开始旅程</button>
+    </div>
+
+    <!-- ========== 答题页 ========== -->
+    <div id="quiz-page" class="page">
+      <p class="quiz-guide">跟随你的直觉，做出选择</p>
+      <button id="back-to-start-btn" class="back-link">← 返回首页</button>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <p class="question-number" id="question-number">第 1 / 20 题</p>
+      <h2 class="question-text" id="question-text"></h2>
+      <div class="options-container" id="options-container"></div>
+      <div class="quiz-nav">
+        <button id="prev-btn" disabled>← 上一题</button>
+        <button id="next-btn" disabled>下一题 →</button>
+      </div>
+    </div>
+
+    <!-- ========== 结果页 ========== -->
+    <div id="result-page" class="page">
+      <div id="result-content"></div>
+      <div class="result-disclaimer">
+        <p>⚠ 本测试仅供娱乐，不构成任何心理评估或专业建议。</p>
+        <p>联系我：QQ 3430755997</p>
+      </div>
+      <button id="restart-btn">重新寻找你的英雄</button>
+    </div>
+
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
